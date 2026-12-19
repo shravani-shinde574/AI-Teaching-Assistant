@@ -100,9 +100,9 @@ The pretrained model is downloaded from Hugging Face during the initial setup an
 
 ## 👩‍💻 Author
 
-**Sakshi Terdale**
+**Shravani Shinde**
 
-GitHub: https://github.com/Sakshi-Terdale
+GitHub: https://github.com/Shravani-Shinde574
 
 ---
 
